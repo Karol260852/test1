@@ -1,8 +1,10 @@
 #include<stdio.h>
 
-int main() {
-    printf("okej");
+int policz(int zmienna,int zmienna2) {
+    return zmienna*zmienna2;
 }
 
-git config --global user.email "260852@edu.p.lodz.pl"
-git config --global user.name "Karol260852"
+int main() {
+    printf("okej");
+    printf("W pierwszym branchu; 2*3=%d",policz(2,3));
+}
